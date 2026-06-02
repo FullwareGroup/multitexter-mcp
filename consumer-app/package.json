@@ -1,0 +1,20 @@
+{
+  "name": "consumer-app",
+  "version": "1.0.0",
+  "description": "Example consumer app that connects to the multitexter-mcp server via HTTP",
+  "main": "client.js",
+  "scripts": {
+    "start": "node client.js",
+    "dev": "nodemon client.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

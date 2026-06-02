@@ -1,0 +1,65 @@
+{
+  "mcpServers": {
+    "multitexter": {
+      "url": "https://mcp.multitexter.com/mcp",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_YOUR_MCP_AUTH_TOKEN"
+      },
+      "metadata": {
+        "package": "multitexter-mcp",
+        "docs": [
+          "api_authentication_doc",
+          "send_sms_doc"
+        ],
+        "mode": "remote",
+        "version_context": {
+          "package_manager": "npm",
+          "detected_api_version": "v1",
+          "detected_package_version": null,
+          "dependencies": {
+            "@modelcontextprotocol/sdk": "^1.29.0",
+            "axios": "^1.16.1",
+            "dotenv": "^17.4.2",
+            "express": "^5.2.1",
+            "zod": "^3.25.76",
+            "nodemon": "^3.1.14"
+          }
+        }
+      }
+    },
+    "multitexter_local_fallback": {
+      "command": "npx",
+      "args": [
+        "multitexter-mcp",
+        "serve",
+        "--stdio"
+      ],
+      "env": {
+        "MULTITEXTER_BASE_URL": "https://api.multitexter.com",
+        "MULTITEXTER_API_TOKEN": ""
+      },
+      "metadata": {
+        "package": "multitexter-mcp",
+        "docs": [
+          "api_authentication_doc",
+          "send_sms_doc"
+        ],
+        "mode": "local-fallback",
+        "version_context": {
+          "package_manager": "npm",
+          "detected_api_version": "v1",
+          "detected_package_version": null,
+          "dependencies": {
+            "@modelcontextprotocol/sdk": "^1.29.0",
+            "axios": "^1.16.1",
+            "dotenv": "^17.4.2",
+            "express": "^5.2.1",
+            "zod": "^3.25.76",
+            "nodemon": "^3.1.14"
+          }
+        },
+        "fallback_for": "multitexter"
+      }
+    }
+  }
+}

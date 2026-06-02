@@ -1,0 +1,58 @@
+{
+  "name": "multitexter-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Multitexter action tools and implementation-ready API docs tools.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FullwareGroup/multitexter-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FullwareGroup/multitexter-mcp/issues"
+  },
+  "homepage": "https://github.com/FullwareGroup/multitexter-mcp#readme",
+  "main": "src/server.js",
+  "bin": {
+    "multitexter-mcp": "src/cli/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "multitexter",
+    "sms",
+    "copilot",
+    "streamable-http"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "dev": "node src/server.js",
+    "serve:stdio": "node src/cli/index.js serve --stdio",
+    "install:mcp": "node src/cli/index.js install"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "axios": "^1.16.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "documentation.md",
+    ".env.example",
+    ".env.remote.example",
+    "Dockerfile",
+    "render.yaml"
+  ]
+}

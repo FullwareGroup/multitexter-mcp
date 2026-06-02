@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: multitexter-mcp
+    runtime: docker
+    plan: starter
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: MCP_AUTH_TOKENS
+        sync: false
+      - key: MULTITEXTER_BASE_URL
+        value: https://api.multitexter.com
+      - key: MULTITEXTER_API_TOKEN
+        sync: false
+      - key: SMS_API_URL
+        value: https://api.multitexter.com
+      - key: SMS_API_KEY
+        sync: false
+      - key: SMS_SENDER_ID
+        sync: false

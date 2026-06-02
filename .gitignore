@@ -1,0 +1,4 @@
+.env
+/node_modules
+/consumer-app/node_modules
+consumer-app/.env
