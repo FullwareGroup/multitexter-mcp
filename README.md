@@ -178,6 +178,8 @@ This repository includes:
 - `Dockerfile`
 - `render.yaml`
 - `.env.remote.example`
+- `vercel.json`
+- `api/index.js`
 
 Render quick start:
 
@@ -186,6 +188,14 @@ Render quick start:
 3. Set secure environment variables for `MCP_AUTH_TOKENS`, `SMS_API_KEY`, and `MULTITEXTER_API_TOKEN`
 4. Deploy and confirm `GET /health` returns `200`
 5. Use the deployed `/mcp` URL in installer remote mode
+
+Vercel quick start:
+
+1. Push this branch to GitHub
+2. In Vercel, import the repository and keep Framework Preset as `Other`
+3. Add environment variables: `MCP_AUTH_TOKENS`, `SMS_API_URL`, `SMS_API_KEY`, `SMS_SENDER_ID`, `MULTITEXTER_BASE_URL`, `MULTITEXTER_API_TOKEN`
+4. Deploy and confirm `GET /health` returns `200`
+5. Use `https://<your-vercel-domain>/mcp` as your remote MCP URL
 
 ## Version-aware docs behavior
 

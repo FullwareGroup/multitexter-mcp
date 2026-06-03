@@ -82,7 +82,7 @@ function createServer() {
   return server;
 }
 
-async function startHttpServer() {
+function createHttpApp() {
   const app = express();
   app.use(express.json());
 
@@ -131,6 +131,12 @@ async function startHttpServer() {
     }
   });
 
+  return app;
+}
+
+async function startHttpServer() {
+  const app = createHttpApp();
+
   const port = process.env.PORT || 3001;
   app.listen(port, () => {
     console.log(`MCP server listening on http://localhost:${port}/mcp`);
@@ -159,4 +165,10 @@ if (require.main === module) {
   });
 }
 
-module.exports = { createServer, main, startHttpServer, startStdioServer };
+module.exports = {
+  createServer,
+  createHttpApp,
+  main,
+  startHttpServer,
+  startStdioServer,
+};
